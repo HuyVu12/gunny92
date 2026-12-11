@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <config>
+    <FLASHSITE value="http://127.0.0.1:8888/flash/" />
+    <BACKUP_FLASHSITE value="http://127.0.0.1:8888/flash/" />
+    <!-- æ˜¯å¦ä½¿ç”¨md5å¤´æ ¡éªŒ -->
+    <USE_MD5 value="false" />
+    <SITE value="http://127.0.0.1:8888/res/" />
+    <FIRSTPAGE value="http://127.0.0.1:8888/" />
+    <REGISTER value="http://127.0.0.1:8888/" />
+    <REQUEST_PATH value="http://127.0.0.1:8888/request/" />
+    <LOGIN_PATH value="http://127.0.0.1:8888/" siteName="é£Žäº‘å¼¹å¼¹å ‚" />
+    <FILL_PATH value="http://127.0.0.1:8888/" />
+    <WEEKLYSITE value="http://127.0.0.1:8888/flash/" />
+    <POLICY_FILES>
+      <file value="http://127.0.0.1:8888/crossdomain.xml" />
+    </POLICY_FILES>
+    <FIGHTLIB value="true" />
+    <ALLOW_MULTI value="true" />
+    <!-- Hung Add -->
+    <SUIT enable="true" />
+    <GODSYAH enable="true" />
+    <TOTEM enable="true" />
+    <ITEMADVANCE enable="true" />
+    <LATEN enable="true" />
+    <GEMSTORE enable="true" />
+    <NECKLACE enable="true" />
+    <LOVERING enable="true" />
+    <!-- End Add -->
+    <GEMSTONE enable="false" />
+    <DUNGEON_OPEN value="0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,19,20,23,17,15,16,33,34,18,20" />
+    <TRAINER_PATH value="tutorial.swf" />
+    <MUSIC_LIST value="4004,1002,1003,1004,1005,1006,1007,1008,1009,1010,1011,1012,1013,1014,1023,1024,1025,1026,1027,1028,1029,1030,1031,1032,1034,1035,1036,1037,1038,1039,1040,1059,1060,1061,1062,1063,1065,1067,1068,1069,1077" />
+    <LANGUAGE value="vietnam" />
+    <PARTER_ID value="4004212" />
+    <STATISTIC value="true" />
+    <SUCIDE_TIME value="120" />
+    <!-- æˆ˜æ–—ä¸­çš„ç®±å­æ˜¾ç¤ºï¼Œ1ç®±å­ï¼Œ3ç²½å­ï¼Œ4æœˆé¥¼ï¼Œ5å—ç“œï¼Œ6é“ƒé“›ï¼Œ7ç¯ç¬¼,8æ–°æ˜¥ç¯ç¬¼-->
+    <GAME_BOXPIC value="8" />
+    <ISTOPDERIICT value="true" />
+    <COUNT_PATH value="http://assayerhandler.7road.com/" />
+    <PHP isShow="false" link="false" site="http://baidu.com/" infoPath="http://stest.ddt.kaixin001.com.cn/test/SnsServer/GetSnsUserPortrait?uid={uid}" />
+    <OFFICIAL_SITE value="http://www.7road.com" />
+    <GAME_FORUM value="http://hi.baidu.com" />
+    <COMMUNITY_FRIeng_PATH isUser="false" value="http://d9.the9.com/webgame/ddt/addfrieng.php" />
+    <COMMUNITY_INVITE_PATH value="http://d9.the9.com/webgame/ddt/invite.php" />
+    <!-- ç¤¾åŒºå¼€å…³-->
+    <COMMUNITY_FRIeng_LIST_PATH value="https://quest16.oasgames.com/IMFriengsBbs.ashx" snsPath="http://stest.ddt.kaixin001.com.cn/test/SnsServer/NotifySnsUserUpgrade" isexist="false" isexistBtnVisble="false" />
+    <COMMUNITY_FRIeng_INVITED_SWITCH value="false" invitedOnline="false" />
+    <!-- æ–°æµªå¾®åšç¬¬1ä»£ï¼ŒæŠŠç¤¾åŒºæ˜¾ç¤ºä¸ºå¾®åš-->
+    <COMMUNITY_MICROBLOG value="false" />
+    <!-- æ–°æµªå¾®åšç¬¬2ä»£-->
+    <COMMUNITY_SINA_SECOND_MICROBLOG value="false" />
+    <ALLOW_POPUP_FAVORITE value="false" />
+    <FILL_JS_COMMAND value="sandaFillHandler" enable="false" />
+    <SHIELD_NOTICE value="false" />
+    <!-- æ¡Œé¢æ”¶è—å¼€å…³èŠ‚ç‚¹ -->
+    <DAILY enable="true" />
+    <!--å®¢æœç³»ç»Ÿå¼€å…³èŠ‚ç‚¹-->
+    <FEEDBACK enable="true" />
+    <!--å®¢æˆ·ç«¯ä¸‹è½½å¼€å…³èŠ‚ç‚¹-->
+    <DOWNLOAD value="true" />
+    <!--è·¨åŒºå¤§å–‡å­å¼€å…³èŠ‚ç‚¹ -->
+    <CROSSBUGGlLEBTN enable="true" />
+    <!--å åœç³»ç»Ÿå¼€å…³èŠ‚ç‚¹-->
+    <LOTTERY enable="false" />
+    <!--å¹¸è¿æ•°å­—çš„å¼€å…³èŠ‚ç‚¹ -->
+    <LUCKY_NUMBER enable="true" />
+    <!--å•æœºç‰ˆæ–°æ‰‹å¼•å¯¼çš„å¼€å…³-->
+    <TRAINER_STANDALONE value="true" />
+    <!--3.3ä¹‹å‰çš„æ–°ç‰ˆæ–°æ‰‹å¼•å¯¼å¼€å…³-->
+    <USER_GUILD_ENABLE value="true" />
+    <!--è¿œå¾ç å¤´ç­‰çº§é™åˆ¶-->
+    <MINLEVELDUPLICATE value="8" />
+    <!-- DISABLE_TASK_ID ä¸ºç¦ç”¨çš„ä»»åŠ¡çš„IDï¼Œå¦‚æœ‰å¤šä¸ªï¼Œè¯·ç”¨é€—å·éš”å¼€ for example : 1002,1003,1004,æ–°æµªéœ€è¦å±è”½çš„ä»»åŠ¡378,379,380,381,604-->
+    <DISABLE_TASK_ID value="545,382,383,384,385" />
+    <CLIENT_DOWNLOAD value="" />
+    <STATISTICS enable="true" />
+    <!-- 360æ¸¸æˆç»Ÿè®¡ï¼ŒåŒ…æ‹¬ç™»é™†ï¼Œè¿›å…¥æˆ˜æ–—ç­‰-->
+    <EXTERNAL_INTERFACE_360 value="http://s.1360.cn/game_event" enable="false" />
+    <!--å°æ¸¸æˆç­‰çº§é™åˆ¶å¼€å…³-->
+    <LITTLEGAMEMINLV value="20" />
+    <!-- äº¤å‹ä¸­å¿ƒå’Œç»“å©šçš„å¼€å…³-->
+    <SHOW_BACKGROUND value="true" />
+    <FRAME_TIME_OVER_TAG value="67" />
+    <!-- æ¸¸æˆè¾¹æ¡†èƒŒæ™¯å¼€å…³ -->
+    <MODULE>
+      <WEEKLY enable="true" />
+      <CIVIL enable="true" />
+      <CHURCH enable="true" />
+    </MODULE>
+    <CHAT_FACE>
+      <DISABLED_LIST list="38" />
+    </CHAT_FACE>
+    <!-- æ¯å¸§æ‰§è¡Œçš„æ¯«ç§’æ•°,æ­£å¸¸å€¼åº”ä¸º40æ¯«ç§’,å¹¶å…è®¸åœ¨35è‡³45æ¯«ç§’ä¹‹é—´æ³¢åŠ¨  (æ¸¸æˆå†…æ­£å¸¸å¸§é€Ÿä¸º 25å¸§/ç§’)-->
+    <!-- è¿žç»­ä½ŽäºŽä¸Šè¿°æ¯«ç§’çš„å¸§æ•° (æ¸¸æˆå†…æ­£å¸¸å¸§é€Ÿä¸º 25å¸§/ç§’) -->
+    <GAME_FRAME_CONFIG>
+      <FRAME_OVER_COUNT_TAG value="25" />
+    </GAME_FRAME_CONFIG>
+    <PETS_EAT enable="true" />
+  </config>
+  <update>
+    <version from="1" to="261">
+      <file value="flash/*" />
+      <file value="*" />
+    </version>
+  </update>
+</root>

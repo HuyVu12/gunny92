@@ -1,0 +1,23 @@
+# WebPortal .gitignore
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.swf
+*.png
+characterDefine.xml
+config.xml
+partical.xml
+particallite.xml
+resourceUpFile.xml
+update.xml
+cmfriendicon/
+image/
+particales/
+weekly/
+ui/
+smallnote.txt
+*.log
+*.tmp
+bin/roslyn/
+obj/

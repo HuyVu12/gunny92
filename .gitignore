@@ -1,0 +1,19 @@
+# Gunny 9.2 Root .gitignore
+# Monorepo: WebPortal/ and Gunny92/ are tracked here (no longer separate repositories)
+Gunny92_DB/
+macOS_Client/
+Gunny92/db/admin.bak
+tools/venv/
+logs/
+
+# Temporary and installer directories
+SQLEXPR_x64_ENU/
+scratch/
+GunnyClient_Release/
+*.tmp
+*.log
+
+# Windows thumbnail and system files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
